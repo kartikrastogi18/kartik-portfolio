@@ -8,27 +8,27 @@ export const profile = {
     'Competitive Programmer',
     'AI/ML Enthusiast',
   ],
-  email: 'kartikrastogi4544@gmail.com',
+  email: 'kartik35_soe@jnu.ac.in',
   github: 'https://github.com/kartikrastogi18',
-  linkedin: 'https://www.linkedin.com/in/kartik-rastogi-113236325',
+  linkedin: 'https://www.linkedin.com/in/kartik-rastogi-113236325/',
   resumeUrl: '/resume.pdf',
   location: 'Jawaharlal Nehru University, New Delhi',
-  photo: '/kartik.png',
+  photo: '/kartik.jpg',
 }
 
 export const about = {
   paragraphs: [
     "I'm a third-year Computer Science student at Jawaharlal Nehru University, living somewhere between a terminal and a whiteboard — architecting backend systems by day and hunting down edge cases in DSA problems by night.",
-    'My craft leans toward full-stack and backend engineering: APIs that hold their ground under real traffic, schemas that don\u2019t buckle at scale, and interfaces that quietly get out of the user\u2019s way. FitConnect and HostelZBuddy are both proof of concept turned proof of execution — fitness accountability and hostel administration, solved with production-grade tooling instead of toy demos.',
-    '500+ problems deep on LeetCode and 700+ across the wider DSA/CP landscape, competitive programming has stopped being a hobby and become instinct — a way of reasoning about correctness and complexity before a single line of code gets written. Beyond the backend, I actively work with Deep Learning, Generative AI, and Agentic AI — building models and intelligent agents with Scikit-learn and Pandas, and treating machine learning less as a buzzword and more as another tool for solving real problems.',
+    'My craft leans toward full-stack and backend engineering: APIs that hold their ground under real traffic, schemas that don\u2019t buckle at scale, and interfaces that quietly get out of the user\u2019s way. FitConnect, BugHunter-AI, and Nirmaan are proof of concept turned proof of execution — from real-time fitness platforms and RAG-powered code investigation to multi-role construction management, built with production-grade tooling instead of toy demos.',
+    '500+ problems deep on LeetCode and 700+ across the wider DSA/CP landscape, competitive programming has stopped being a hobby and become instinct — a way of reasoning about correctness and complexity before a single line of code gets written. Beyond the backend, I actively work with Deep Learning, Generative AI, RAG, and Agentic AI — building models and intelligent systems with PyTorch, Scikit-learn, Pandas, NumPy, and SHAP, and treating machine learning less as a buzzword and more as another tool for solving real problems.',
   ],
 }
 
 export const skills = [
   'C++',
   'C',
-  'JavaScript',
   'Python',
+  'JavaScript',
   'SQL',
   'React',
   'HTML',
@@ -36,89 +36,84 @@ export const skills = [
   'Tailwind CSS',
   'Node.js',
   'Express',
+  'FastAPI',
+  'Flask',
+  'Socket.IO',
   'PostgreSQL',
   'MySQL',
+  'SQLite',
   'MongoDB',
+  'PyTorch',
   'Docker',
   'Git',
   'Postman',
+  'Vercel',
   'Machine Learning',
 ]
 
 export const aimlFocus = [
-  'Deep Learning',
+  'PyTorch',
   'Generative AI',
+  'RAG',
   'Agentic AI',
+  'Deep Learning',
   'Scikit-learn',
   'Pandas',
+  'NumPy',
+  'SHAP',
 ]
 
 export const projects = [
   {
     id: 'fitconnect',
     name: 'FitConnect',
-    tag: 'AI-Powered Fitness Platform',
+    tag: 'Full-Stack Fitness Platform',
     description:
-      'A full-stack fitness platform with authenticated user accounts, real-time coaching chat, and a working payments flow — built to feel like a product, not a demo.',
-    tech: ['React', 'Vite', 'Tailwind', 'Node.js', 'Express', 'PostgreSQL', 'Sequelize', 'Socket.IO'],
+      'A full-stack fitness platform with JWT authentication, real-time coaching chat, and integrated Stripe payments — deployed on Vercel and Render with PostgreSQL.',
+    tech: ['React', 'Vite', 'Tailwind', 'Node.js', 'Express', 'PostgreSQL', 'Sequelize', 'Socket.IO', 'Stripe'],
     features: [
-      'JWT authentication with OTP email verification',
+      'JWT authentication with OTP verification and role-based access',
       'Real-time messaging via Socket.IO',
-      'Stripe payment integration (demo mode)',
-      'Fitness tracking and progress workflows',
+      'Stripe payment integration for premium trainer chats',
+      'Deployed on Vercel and Render with PostgreSQL & Sequelize ORM',
     ],
     github: 'https://github.com/kartikrastogi18/FitConnect',
     live: 'https://fit-connect-plum-nine.vercel.app/',
     year: '2024',
   },
   {
-    id: 'hostelzbuddy',
-    name: 'HostelZBuddy',
-    tag: 'Hostel ERP System',
+    id: 'bughunter-ai',
+    name: 'BugHunter-AI',
+    tag: 'AI Code Investigation Platform',
     description:
-      'A hostel management platform with role-based dashboards and JWT authentication — built to replace paper registers with scalable, auditable REST APIs.',
-    tech: ['React', 'Node.js', 'Express.js', 'PostgreSQL'],
+      'An AI-powered code investigation platform for repository analysis, semantic code search, and automated bug detection using RAG and machine learning.',
+    tech: ['React', 'Node.js', 'Python', 'PostgreSQL', 'PyTorch', 'RAG'],
     features: [
-      'Role-based dashboards with JWT authentication',
-      'Announcements and complaint tracking',
-      'Request management workflows',
-      'Scalable REST APIs with a PostgreSQL backend',
+      'Repository code ingestion and automated bug detection',
+      'Embedding-based storage and semantic code search with RAG',
+      'ML-based defect classification powered by PyTorch',
+      'AI-assisted root cause analysis for faster debugging',
     ],
-    github: 'https://github.com/kartikrastogi18',
+    github: 'https://github.com/kartikrastogi18/BugHunter-AI',
     live: null,
-    year: '2024',
+    year: '2026',
   },
   {
-    id: 'library-management',
-    name: 'Library Management System',
-    tag: 'Full-Stack CRUD System',
+    id: 'nirmaan-software',
+    name: 'Nirmaan (BuildPulse Pro)',
+    tag: 'Construction Management Platform',
     description:
-      'A full-stack library system for managing users, book inventory, and lending — built around clean relational schema design.',
-    tech: ['Node.js', 'Express', 'Sequelize', 'PostgreSQL'],
+      'A multi-role construction management platform for project owners, managers, architects, and contractors to streamline site operations end-to-end.',
+    tech: ['Python', 'Flask', 'JavaScript', 'HTML', 'CSS', 'REST APIs', 'JSON'],
     features: [
-      'User and book catalog management',
-      'Borrow/return workflows with due tracking',
-      'Relational schema built for scale',
+      'Multi-role access for owners, managers, architects, and contractors',
+      'Project tracking, task delegation, and daily site reports',
+      'Labour attendance and material requisition with approval workflows',
+      'Blueprint review, finance management, and client portal modules',
     ],
-    github: 'https://github.com/kartikrastogi18',
-    live: null,
-    year: '2023',
-  },
-  {
-    id: 'querygen',
-    name: 'QueryGen',
-    tag: 'AI SQL Query Generator',
-    description:
-      'An AI-powered SQL generator that converts natural language into executable SQL, built on the Gemini API with a responsive React frontend.',
-    tech: ['React', 'Node.js', 'Gemini API'],
-    features: [
-      'Natural language to executable SQL conversion',
-      'Powered by the Gemini API',
-      'Responsive React frontend, deployed on Vercel',
-    ],
-    github: 'https://github.com/kartikrastogi18',
-    live: null,
-    year: '2024',
+    github: 'https://github.com/kartikrastogi18/nirmaan-software',
+    live: 'https://nirmaan-software-1.onrender.com/',
+    year: '2026',
   },
   {
     id: 'flappy-dqn',
@@ -136,22 +131,6 @@ export const projects = [
     live: null,
     year: '2023',
   },
-  {
-    id: 'crop-recommendation',
-    name: 'Crop Recommendation System',
-    tag: 'Applied Machine Learning',
-    description:
-      'An ML pipeline recommending optimal crops from soil and climate parameters, comparing multiple classical models for best accuracy.',
-    tech: ['Python', 'Pandas', 'Scikit-learn', 'Decision Tree', 'Random Forest', 'Naive Bayes', 'KMeans'],
-    features: [
-      'Multi-model comparison for best-fit accuracy',
-      'Feature engineering on agricultural datasets',
-      'Clustering-based crop grouping with KMeans',
-    ],
-    github: 'https://github.com/kartikrastogi18',
-    live: null,
-    year: '2023',
-  },
 ]
 
 export const education = [
@@ -161,6 +140,13 @@ export const education = [
     detail: 'CGPA: 7.23 / 9.0',
     period: 'Aug 2024 – Present',
     location: 'New Delhi',
+  },
+  {
+    institute: 'Class XII (Senior Secondary)',
+    degree: 'CBSE Board · 93% · JEE Advanced 2024 Qualified',
+    detail: 'PCM',
+    period: '2023 – 2024',
+    location: 'India',
   },
 ]
 
@@ -191,7 +177,7 @@ export const experience = [
 export const achievements = [
   { value: '700+', label: 'DSA / CP Problems Solved' },
   { value: 'Top 3', label: 'Co.L.D CP Challenge 2.0 — Codeforces Marathon' },
-  { value: 'Scholar', label: 'Reliance Foundation Scholarship' },
+  { value: 'Scholar', label: 'Reliance Foundation Undergraduate Scholarship' },
 ]
 
 export const navLinks = [

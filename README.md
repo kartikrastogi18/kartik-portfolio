@@ -49,7 +49,7 @@ Prefer the CLI instead of GitHub? `npm i -g vercel`, then run `vercel` from this
 Everything text-based lives in one file: `src/data/data.js` — profile info, about copy, skills list, projects, education, experience, achievements, and nav links. Most updates (new project, new achievement, a tweaked bio line) only require editing that one file, no need to touch components.
 
 Assets:
-- `public/kartik.png` — hero photo
+- `public/kartik.jpg` — hero photo
 - `public/resume.pdf` — the file the Resume buttons download (swap in a new PDF with the same filename to update it)
 - `public/favicon.svg` — browser tab icon
 

@@ -17,6 +17,12 @@ import {
   SiGit,
   SiPostman,
   SiTailwindcss,
+  SiFastapi,
+  SiFlask,
+  SiSocketdotio,
+  SiSqlite,
+  SiPytorch,
+  SiVercel,
 } from 'react-icons/si'
 import { skills, aimlFocus } from '../data/data'
 
@@ -32,12 +38,18 @@ const iconMap = {
   'Tailwind CSS': SiTailwindcss,
   'Node.js': SiNodedotjs,
   Express: SiExpress,
+  FastAPI: SiFastapi,
+  Flask: SiFlask,
+  'Socket.IO': SiSocketdotio,
   PostgreSQL: SiPostgresql,
   MySQL: SiMysql,
+  SQLite: SiSqlite,
   MongoDB: SiMongodb,
+  PyTorch: SiPytorch,
   Docker: SiDocker,
   Git: SiGit,
   Postman: SiPostman,
+  Vercel: SiVercel,
   'Machine Learning': BrainCircuit,
 }
 

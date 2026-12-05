@@ -63,7 +63,7 @@ export default function Contact() {
               <span className="w-10 h-10 flex items-center justify-center rounded-full border border-border group-hover:border-blue transition-colors">
                 <Linkedin size={16} />
               </span>
-              linkedin.com/in/kartikrastogi18
+              linkedin.com/in/kartik-rastogi-113236325
             </a>
           </div>
         </motion.div>
